@@ -1,0 +1,42 @@
+﻿formulario;ordem;pergunta;tipo;obrigatoria;opcoes
+Formulário para menores de idade;1;Nome completo do participante menor de 14 anos;text;sim;
+Formulário para menores de idade;2;Gênero;select;sim;Feminino | Masculino | Não binárie | Prefiro não responder
+Formulário para menores de idade;3;Data de nascimento;date;sim;
+Formulário para menores de idade;4;Possui alguma deficiência?;select;não;Sim | Não | Prefiro não informar
+Formulário para menores de idade;5;Selecione:;select;sim;Mobilidade limitada | Deficiencia Visual | Deficiencia Auditiva | Outro
+Formulário para menores de idade;6;Escreva qual sua outra deficiência:;text;sim;
+Formulário para menores de idade;7;TERMO DE CONSENTIMENTO USO DE DADOS E IMAGEM MENOR (FORMULARIO MENOR DE 14 ANOS);terms;sim;
+Formulário Principal;1;Nome Social;text;não;
+Formulário Principal;2;Com qual gênero você se identifica?;select;sim;Feminino | Masculino | Não binárie | Prefiro não responder
+Formulário Principal;3;País;country;sim;
+Formulário Principal;4;Caso você more no Brasil, selecione o estado da sua residência.;state;sim;
+Formulário Principal;5;Cidade;text;sim;
+Formulário Principal;6;Você mora em Foz do Iguaçu?;select;sim;Sim | Não
+Formulário Principal;7;Qual o bairro de Foz do Iguaçu você mora?;text;sim;
+Formulário Principal;9;Data de Nascimento;date;sim;
+Formulário Principal;10;Você é menor de idade?;select;sim;Sim | Não
+Formulário Principal;11;Nome completo do responsável;text;sim;
+Formulário Principal;12;Documento de identificação do responsável;text;sim;
+Formulário Principal;13;Whatsapp;phone;sim;
+Formulário Principal;14;Qual perfil melhor representa você?;select;sim;Estudante | Professor(a) / Educador(a) | Pesquisador(a) / Cientista | Empreendedor(a) / Startupeiro(a) | Empresario(a) / Executivo(a) | Entusiasta / Comunidade | Investidor(a) | Profissional de empresa privada | Profissional do setor público | Profissional autonomo e/ou freelancer | Organizacao da sociedade civil / terceiro setor
+Formulário Principal;15;Se estudante, qual o nome da instituição (escola/universidade)?;text;sim;
+Formulário Principal;16;Se educador, qual o nome da instituição (escola/universidade)?;text;sim;
+Formulário Principal;17;Se empreendedor, qual é seu cargo?;text;sim;
+Formulário Principal;18;Se empreendedor, qual é o nome da empresa?;text;sim;
+Formulário Principal;19;Se empresário, qual é o seu cargo ?;text;sim;
+Formulário Principal;20;Se empresário, qual é o nome da empresa?;text;sim;
+Formulário Principal;21;Se profissional de empresa privada, qual é o nome da instituição/empresa?;text;sim;
+Formulário Principal;22;Se profissional do setor público, qual é o nome da instituição/órgão?;text;sim;
+Formulário Principal;23;Qual é o nome da instituição que você representa?;text;sim;
+Formulário Principal;24;Como você se autodeclara em relação a raça/cor?;select;não;Amarela | Branca | Indigena | Parda | Preta | Prefiro não informar
+Formulário Principal;25;Você se considera uma pessoa com deficiência (PcD)?;select;não;Sim | Não | Prefiro não informar
+Formulário Principal;26;Selecione:;select;não;Mobilidade limitada | Deficiencia Visual | Deficiencia Auditiva | Outro
+Formulário Principal;27;Escreva qual sua outra deficiência:;text;sim;
+Formulário Principal;28;Qual sua área de atuação/interesse? Selecione até 3 opções;checkbox;sim;Agro | Aprendizagem do Futuro | Arte & Cultura | Corpo & Mente | Geeks & Games | Impacto Social | Negócios & Marketing | Sustentabilidade | Tecnologias do Futuro | Transição Energética | Turismo Sustentável
+Formulário Principal;29;Qual é seu principal objetivo ao participar do Festival Iguassu Inova?  Selecione até 3 opções;checkbox;sim;Explorar novas tendências e adquirir conhecimento | Ampliar meu networking | Buscar oportunidades de negócio | Conhecer novas tecnologias e soluções | Buscar oportunidades de investimento | Investir ou conhecer startups | Participar de atividades culturais | Apresentar minha pesquisa
+Formulário Principal;30;Qual programação você pretende acompanhar;select;sim;Palestras/Painéis/Oficinas/Exposições e programações culturais durante o dia, com oportunidade de networking | Shows nacionais | Quero participar da programação completa (Shows + atividades diurnas) | Ainda não defini
+Formulário Principal;31;Como você ficou sabendo do Festival?;checkbox;sim;Redes sociais do Festival Iguassu Inova | E-mail ou newsletter | Um influencer/portal indicou | Google (pesquisa ou anúncio) | Indicação de amigo(a) ou familiar | Escola ou universidade | Empresa ou instituição parceira | Publicidade na rua (outdoor, painéis ou telas) | Rádio ou TV | Ativações do Festival na cidade
+Formulário Principal;32;Como você pretende ir ao Festival Iguassu Inova?;select;sim;De transporte público | De carro de aplicativo/táxi | Carro particular | Moto particular | Ônibus oficial do Festival | Outro
+Formulário Principal;33;Descreva como pretender ir para o Festival Iguassu Inova;text;sim;
+Formulário Principal;34;Termo de autorização e consentimento uso de dados e imagem;terms;sim;
+Formulário Principal;35;Termo de Autorização e Consentimento para Uso de Dados e Imagem de Menor;terms;sim;
