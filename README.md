@@ -1,8 +1,10 @@
 # Iguassu Inova, turismo e ODS
 
+Estudo de caso com dados públicos.
+
 O que os dados públicos já mostram sobre a relação entre o Festival Iguassu Inova, o turismo em Foz do Iguaçu e os Objetivos de Desenvolvimento Sustentável (ODS), e o que valeria medir nas próximas edições.
 
-- **Painel interativo:** [brunnovictor.github.io/iguassu-inova-ods](https://brunnovictor.github.io/iguassu-inova-ods/)
+- **Estudo interativo:** [brunnovictor.github.io/iguassu-inova-ods](https://brunnovictor.github.io/iguassu-inova-ods/)
 - **Apresentação:** [7 slides em PDF](apresentacao_iguassu_inova.pdf)
 
 ## Principais resultados
@@ -35,7 +37,7 @@ Os arquivos estão na pasta [`dados`](dados), em CSV separado por ponto e vírgu
 | `inscricao_festival_2026_perguntas.csv` | Perguntas do formulário de inscrição | Página arquivada em 28/08/2026 |
 | `ods_indicadores_turismo.csv` | Situação dos indicadores das metas 8.9 e 12.b | IBGE, ODS Brasil |
 
-Os links de todas as fontes estão no fim do painel.
+Os links de todas as fontes estão no capítulo Método do estudo interativo.
 
 ## Como os projetos foram classificados
 
@@ -49,6 +51,6 @@ Cada projeto recebeu um ODS principal, escolhido pelo problema que tenta resolve
 
 ## Sobre
 
-Exercício independente de Brunno Victor, graduando em Ciências Econômicas (UNILA), sem vínculo com o Itaipu Parquetec. Dezembro de 2026.
+Estudo independente de Brunno Victor, graduando em Ciências Econômicas (UNILA), sem vínculo com o Itaipu Parquetec. Dezembro de 2026.
 
 Contato: [LinkedIn](https://www.linkedin.com/in/brunno-victor-75286a13a/)
