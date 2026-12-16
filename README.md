@@ -2,21 +2,25 @@
 
 O que os dados públicos já mostram sobre a relação entre o Festival Iguassu Inova, o turismo em Foz do Iguaçu e os Objetivos de Desenvolvimento Sustentável (ODS), e o que valeria medir nas próximas edições.
 
-- **Painel interativo:** `index.html`
+- **Painel interativo:** [brunnovictor.github.io/iguassu-inova-ods](https://brunnovictor.github.io/iguassu-inova-ods/)
 - **Apresentação:** [7 slides em PDF](apresentacao_iguassu_inova.pdf)
 
 ## Principais resultados
 
-- De janeiro a outubro de 2026, chegaram 30% mais passageiros de avião a Foz do que no mesmo período de 2025. A conta inclui moradores, não só turistas.
+- De janeiro a outubro de 2026, chegaram 30% mais passageiros de avião a Foz do que no mesmo período de 2025. A conta inclui todos os passageiros, inclusive moradores. Não quer dizer 30% mais turistas.
 - O festival de 2026 teve inscritos de todos os estados, mas não encontrei publicado quantas pessoas vieram de cada lugar.
-- Saúde, consumo responsável e agricultura somam 47% dos 500 projetos da FIciências 2026. Só 6 tratam de turismo ou de um atrativo turístico.
+- Saúde, consumo responsável e agricultura somam 47% dos 500 projetos da FIciências 2026, a feira de ciências do festival. Só 6 tratam de turismo ou de um atrativo turístico.
 
 ## Proposta
+
+O festival é gratuito e quer democratizar o acesso. Os dados podem mostrar até onde ele chega.
 
 Incluir duas perguntas na inscrição, para quem não mora em Foz:
 
 1. Quantas noites você vai dormir em Foz?
 2. Qual é o principal motivo da sua viagem?
+
+E comparar inscritos e presentes, por cidade. Muitas faltas em lugares distantes indicariam que a viagem pode ser uma barreira.
 
 ## Dados
 
@@ -39,8 +43,8 @@ Cada projeto recebeu um ODS principal, escolhido pelo problema que tenta resolve
 
 ## Limites
 
-- A classificação por ODS é exploratória, feita quase toda pelo título. Não é oficial e pode ter erros.
-- Os dados de turismo são mensais e o festival dura quatro dias. Nada aqui prova efeito do festival sobre o turismo.
+- A classificação dos projetos por ODS foi feita para este estudo, quase toda pelo título. Não é oficial e pode ter erros.
+- Os dados de turismo são mensais e o festival dura quatro dias. Nenhum dado aqui prova que o festival aumentou o turismo.
 - O formulário de inscrição consultado é de agosto de 2026 e pode ter mudado até o evento.
 
 ## Sobre

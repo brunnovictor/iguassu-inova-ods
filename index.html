@@ -9,31 +9,37 @@
 <meta property="og:description" content="Painel com dados públicos sobre o Festival Iguassu Inova, a FIciências, o turismo em Foz do Iguaçu e os ODS.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e3d7e'/%3E%3Cpath d='M8 24V16M16 24V8M24 24V12' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23003c6a'/%3E%3Cpath d='M8 24V16M16 24V8M24 24V12' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
 :root{
   color-scheme:light;
-  --page:#f9f9f9; --surface:#fff; --ink:#191919; --ink2:#666; --grid:#e7e7e7; --axis:#c2c2c2;
-  --border:rgba(11,11,11,.10); --blue:#257de0; --blue-wash:#eaf3fe; --blue-dark:#0f4a96;
-  --y2024:#84b9f3; --y2025:#257de0; --y2026:#0e3d7e; --mute:#c2c2c2;
+  --page:#f2f6f9; --surface:#fff; --ink:#191919; --ink2:#666; --grid:#e7e7e7; --axis:#c2c2c2;
+  --border:rgba(11,11,11,.10); --blue:#0082c4; --navy:#003c6a; --deep:#001e3e; --green:#009339; --gold:#fab518;
+  --grad:linear-gradient(115deg,#001e3e 0%,#003c6a 38%,#00608f 70%,#00775a 100%);
+  --y2024:#6bb8e6; --y2025:#0082c4; --y2026:#003c6a; --mute:#c2c2c2;
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-header{background:var(--surface);border-bottom:1px solid var(--border);padding-top:24px}
-h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+.topo{background:var(--grad);color:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px rgba(0,30,62,.25)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:64px}
+.marca{color:#fff;text-decoration:none;font-weight:700;font-size:18px;line-height:1.2}
+.marca span{display:block;font-weight:400;font-size:13px;color:#cfe3f1}
+.marca:hover span{text-decoration:underline}
 h2{font-size:22px;line-height:1.3;margin:0 0 6px}
 h3{font-size:17px;line-height:1.35;margin:0 0 4px}
 p{margin:0 0 10px}
 .sub{color:var(--ink2);margin:0}
+.card{scroll-margin-top:80px}
 .lead{color:var(--ink2);max-width:75ch;margin-bottom:18px}
-a{color:#1b64be}
-nav{display:flex;gap:4px;margin-top:18px;overflow-x:auto}
-nav button{font:inherit;background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;color:var(--ink2);cursor:pointer;white-space:nowrap}
-nav button:hover{color:var(--ink)}
-nav button[aria-selected=true]{color:var(--ink);font-weight:600;border-color:var(--blue)}
+a{color:#00639a}
+nav{display:flex;gap:4px}
+nav button{font:inherit;background:none;border:0;border-radius:8px;padding:8px 14px;color:#e3eff7;cursor:pointer;white-space:nowrap}
+nav button:hover{background:rgba(255,255,255,.14);color:#fff}
+nav button[aria-selected=true]{background:#fff;color:var(--navy);font-weight:600}
+.topo :focus-visible,#capa :focus-visible{outline-color:var(--gold)}
 :focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-main.wrap{padding-top:26px;padding-bottom:10px}
+main.wrap{padding-top:32px;padding-bottom:10px}
 section[hidden]{display:none}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:18px;min-width:0}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -91,16 +97,59 @@ input[type=range]{width:100%;accent-color:var(--blue)}
 .big{font-size:48px;font-weight:600;line-height:1.1}
 ol,ul{margin:6px 0 0;padding-left:20px}
 li{margin-bottom:5px}
-footer.wrap{color:var(--ink2);font-size:14px;padding-top:10px;padding-bottom:40px}
-footer ul{columns:2;column-gap:30px}
-footer li{break-inside:avoid}
-@media(max-width:800px){nav{flex-wrap:wrap}nav button{padding:8px 10px}#b-tur{margin-bottom:8px}.grid2,.sim{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr}footer ul{columns:1}h1{font-size:22px}.big{font-size:40px}}
+.rodape{background:var(--deep);color:#c9dae6;font-size:14px;margin-top:26px;padding:26px 0 36px}
+.rodape h3{color:#fff}.rodape a{color:#9fd4f2}.rodape summary{color:#fff}
+[hidden]{display:none!important}
+#capa{min-height:100vh;min-height:100svh;background:var(--grad);color:#fff;display:flex;flex-direction:column;position:relative;overflow:hidden;isolation:isolate}
+#capa .ondas{position:absolute;left:0;right:0;bottom:0;width:100%;height:46%;z-index:-1}
+#capa .wrap{width:100%}
+.abre{flex:1;display:flex;flex-direction:column;justify-content:center;padding-top:56px;padding-bottom:36px}
+#capa h1{font-size:clamp(33px,6.2vw,74px);line-height:1.05;letter-spacing:-.02em;margin:0 0 18px;max-width:19ch;text-wrap:balance}
+#capa h1 mark{display:block;background:none;color:var(--gold)}
+#capa .nome{font-size:17px;font-weight:600;margin:0 0 14px;color:#cfe3f1}
+#capa .perg{font-size:clamp(18px,2vw,22px);line-height:1.5;max-width:52ch;margin:0 0 28px;color:#fff}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.acoes a{font-weight:600;text-decoration:none;border-radius:9px;padding:12px 22px;border:1.5px solid transparent}
+.acoes .p{background:var(--gold);color:#1d1a10}.acoes .p:hover{background:#ffc53d}
+.acoes .s{color:#fff;border-color:rgba(255,255,255,.6)}.acoes .s:hover{background:rgba(255,255,255,.12)}
+.portas{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding-bottom:26px}
+.portas a{background:#fff;color:var(--ink);text-decoration:none;border-radius:12px;padding:16px 18px;transition:transform .15s}
+.portas a:hover{transform:translateY(-3px)}
+.portas b{display:block;font-size:30px;line-height:1.15;color:var(--navy)}
+.portas span{display:block;font-size:14px;line-height:1.4;color:#4c5862}
+.portas em{display:block;font-style:normal;font-weight:600;font-size:14px;color:#00639a;margin-top:10px}
+.assina{font-size:14px;color:#e3eff7;padding-bottom:24px}
+@media(prefers-reduced-motion:reduce){.portas a{transition:none}.portas a:hover{transform:none}}
+.rodape ul{columns:2;column-gap:30px}
+.rodape li{break-inside:avoid}
+@media(max-width:800px){.topo{position:static}.topo .wrap{flex-direction:column;align-items:stretch;gap:12px;padding-top:14px;padding-bottom:12px}nav{display:grid;grid-template-columns:1fr 1fr}nav button{padding:8px 6px;font-size:15px}.portas{grid-template-columns:1fr 1fr;gap:10px}.portas a{padding:13px 14px}.portas b{font-size:22px}.abre{padding-top:40px}#b-tur{margin-bottom:8px}.grid2,.sim{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr}.rodape ul{columns:1}.big{font-size:40px}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-  <h1>Iguassu Inova, turismo e ODS</h1>
-  <p class="sub">O que os dados públicos já mostram, e o que valeria medir nas próximas edições. <a href="apresentacao_iguassu_inova.pdf">Ver a apresentação em PDF</a></p>
+<div id="capa">
+  <svg class="ondas" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 150C200 70 380 210 620 150S1010 60 1200 140V400H0Z" fill="#0082c4" opacity=".22"/>
+    <path d="M0 235C230 165 420 290 680 225S1040 165 1200 225V400H0Z" fill="#009339" opacity=".24"/>
+    <path d="M0 315C260 255 470 355 730 305S1060 265 1200 305V400H0Z" fill="#001e3e" opacity=".45"/>
+  </svg>
+  <div class="wrap abre">
+    <p class="nome">Iguassu Inova, turismo e ODS</p>
+    <h1>O Iguassu Inova é gratuito. <mark>Até onde ele chega?</mark></h1>
+    <p class="perg">O festival quer levar ciência e inovação a mais gente. Os dados da inscrição podem mostrar de onde o público vem, que cidades ainda aparecem pouco e como aproximar mais pessoas em 2027.</p>
+    <div class="acoes"><a class="p" href="#festival">Abrir o painel</a><a class="s" href="apresentacao_iguassu_inova.pdf">Ver a apresentação em PDF</a></div>
+  </div>
+  <div class="wrap portas">
+    <a href="#festival"><b>+30 mil</b><span>inscritos no festival em 2026</span><em>Festival</em></a>
+    <a href="#ods"><b id="k-ods"></b><span>projetos de estudantes tratam de turismo ou de um atrativo</span><em>FIciências e ODS</em></a>
+    <a href="#turismo"><b id="k-av"></b><span>de passageiros chegando de avião a Foz, de janeiro a outubro, sobre 2025</span><em>Turismo em Foz</em></a>
+    <a href="#indicadores"><b>2 perguntas</b><span>novas ajudariam a conhecer quem vem de longe</span><em>Indicadores</em></a>
+  </div>
+  <div class="wrap assina">Brunno Victor, graduando em Ciências Econômicas (UNILA). Exercício independente, sem vínculo com o Itaipu Parquetec.</div>
+</div>
+
+<div id="app" hidden>
+<header class="topo"><div class="wrap">
+  <a class="marca" href="#inicio">Iguassu Inova, turismo e ODS<span>Voltar ao início</span></a>
   <nav role="tablist" aria-label="Abas do painel">
     <button role="tab" data-tab="festival" id="t-festival" aria-controls="p-festival">Festival</button>
     <button role="tab" data-tab="ods" id="t-ods" aria-controls="p-ods">FIciências e ODS</button>
@@ -123,7 +172,7 @@ footer li{break-inside:avoid}
     </div>
     <div class="card">
       <h3>FIciências 2025: de cada 3 projetos inscritos, 1 foi apresentado</h3>
-      <p class="sub">Número de projetos em cada etapa</p>
+      <p class="sub">A FIciências é a feira de ciências do festival. Número de projetos em cada etapa</p>
       <div class="chart" id="c-funil"></div>
       <details><summary>Ver em tabela</summary><div id="tb-funil"></div></details>
       <p class="note">O site da FIciências informa 355 projetos apresentados, e o relatório do festival, 357.</p>
@@ -131,20 +180,20 @@ footer li{break-inside:avoid}
     </div>
   </div>
   <div class="card" style="margin-top:18px">
-    <h3>O festival atrai gente de todos os estados e de outros países, mas não achei quantos</h3>
+    <h3>O festival atrai gente de todos os estados e de outros países, mas não achei quantos de cada lugar</h3>
     <p class="sub">De onde vêm, em %</p>
     <div class="legend"><span><i class="sq" style="background:var(--y2024)"></i>Paraná</span><span><i class="sq" style="background:var(--y2025)"></i>Outros estados</span><span><i class="sq" style="background:var(--y2026)"></i>Outros países</span></div>
     <div id="c-orig"></div>
     <details><summary>Ver em tabela</summary><div class="scroll" id="tb-orig"></div></details>
     <p class="note">Em 2026, o festival teve inscritos de todos os estados e de países como Paraguai, Colômbia, Haiti, Peru e Argentina. A inscrição já pergunta país, estado e cidade, então os totais por lugar poderiam ser divulgados, sem dados pessoais.</p>
     <p class="note"><b>Uma sugestão:</b> o formulário de menores de 14 anos não pergunta a cidade. Incluir essa pergunta evitaria deixar as crianças de fora da conta.</p>
-    <div class="limit"><b>Limite:</b> são públicos diferentes. Os percentuais de turistas são conta nossa, com as tabelas 7 e 8 da pesquisa de demanda de agosto de 2026, que não foi desenhada para representar cada país. Na FIciências, a conta usa só os projetos com origem informada.</div>
+    <div class="limit"><b>Limite:</b> turistas, estudantes e inscritos são públicos diferentes. Os percentuais de turistas foram calculados para este estudo, com as tabelas 7 e 8 da pesquisa do Itaipu Parquetec com turistas, de agosto de 2026, que não foi desenhada para representar cada país. Na FIciências, a conta usa só os projetos com origem informada.</div>
   </div>
 </section>
 
 <section id="p-ods" role="tabpanel" aria-labelledby="t-ods" hidden>
   <h2 id="ods-h"></h2>
-  <p class="lead">Projetos confirmados da FIciências 2026, a feira de ciências de estudantes que acontece dentro do festival. Cada projeto recebeu um ODS principal. Clique em uma barra para ver os projetos.</p>
+  <p class="lead">Projetos confirmados da FIciências 2026, a feira de ciências de estudantes que acontece dentro do festival. Cada projeto recebeu um ODS (Objetivo de Desenvolvimento Sustentável) principal, o que mais combina com o problema que ele tenta resolver. Clique em uma barra para ver os projetos.</p>
   <div class="filters">
     <label>Categoria<select id="f-cat"></select></label>
     <label>Origem<select id="f-ori"></select></label>
@@ -157,7 +206,7 @@ footer li{break-inside:avoid}
     <p class="sub" id="ods-n"></p>
     <div class="chart" id="c-ods"></div>
     <details><summary>Ver em tabela</summary><div id="tb-ods"></div></details>
-    <div class="limit"><b>Limite:</b> a classificação é exploratória, feita para este estudo e quase toda pelo título dos projetos. Não é oficial. A lista é a de confirmados até 19/10/2026, e houve trocas depois.</div>
+    <div class="limit"><b>Limite:</b> a classificação foi feita para este estudo, quase toda pelo título dos projetos. Não é oficial. "Sem ODS claro" é quando o título não permitiu decidir. A lista é a de confirmados até 19/10/2026, e alguns projetos foram trocados depois.</div>
   </div>
   <div class="card">
     <h3 id="tur-h"></h3>
@@ -173,8 +222,8 @@ footer li{break-inside:avoid}
 </section>
 
 <section id="p-turismo" role="tabpanel" aria-labelledby="t-turismo" hidden>
-  <h2>2026 é um ano de alta no turismo de Foz, mas o Parque recebeu menos gente em outubro e novembro</h2>
-  <p class="lead">O Parque e os voos mostram o momento do turismo na cidade, não o efeito do festival. O evento dura quatro dias, e os dados são mensais.</p>
+  <h2>2026 é um ano de alta no turismo de Foz, mas o Parque Nacional recebeu menos gente em outubro e novembro</h2>
+  <p class="lead">O Parque Nacional e os voos mostram o momento do turismo na cidade, não o efeito do festival. O evento dura quatro dias, e os dados são mensais.</p>
   <div class="filters"><label>Origem dos voos<select id="f-voo"><option value="1">Todos</option><option value="2">Nacionais</option><option value="3">Internacionais</option></select></label></div>
   <div class="card">
     <h3 id="av-h"></h3>
@@ -182,8 +231,8 @@ footer li{break-inside:avoid}
     <div class="legend" id="lg-av"></div>
     <div class="chart" id="c-av"></div>
     <details><summary>Ver em tabela</summary><div class="scroll" id="tb-av"></div></details>
-    <p class="note">O festival foi em outubro de 2025 e em novembro de 2026. A ANAC ainda não publicou novembro de 2026.</p>
-    <div class="limit"><b>Limite:</b> a ANAC mostra de onde veio o voo, não onde o passageiro mora. Passageiro também não é só turista: a conta inclui moradores e quem viaja a trabalho, pagos e gratuitos.</div>
+    <p class="note">O festival foi em outubro de 2025 e em novembro de 2026. A ANAC, agência de aviação civil, ainda não publicou os voos de novembro de 2026.</p>
+    <div class="limit"><b>Limite:</b> a ANAC mostra de onde veio o voo, não onde o passageiro mora. A conta inclui todos os passageiros, inclusive moradores e quem viaja a trabalho. Por isso, a alta nos voos não quer dizer a mesma alta em turistas.</div>
   </div>
   <div class="grid2">
     <div class="card">
@@ -192,51 +241,51 @@ footer li{break-inside:avoid}
       <div class="legend" id="lg-pq"></div>
       <div class="chart" id="c-pq"></div>
       <details><summary>Ver em tabela</summary><div id="tb-pq"></div></details>
-      <p class="note">Mesmo assim, o Parque bateu o recorde anual já em 1º de dezembro de 2026, com 2.058.540 visitantes.</p>
+      <p class="note">Mesmo assim, o Parque Nacional bateu o recorde anual de visitantes já em 1º de dezembro de 2026, com 2.058.540 visitantes.</p>
     </div>
     <div class="card">
-      <h3>Um em cada cinco entrevistados gastou mais de R$ 5 mil na viagem</h3>
+      <h3>Um em cada cinco turistas entrevistados gastou mais de R$ 5 mil na viagem</h3>
       <p class="sub">Gasto médio total na viagem, setembro de 2025, em % dos entrevistados</p>
       <div class="chart" id="c-gasto"></div>
       <details><summary>Ver em tabela</summary><div id="tb-gasto"></div></details>
-      <p class="note">Pesquisa de demanda do Itaipu Parquetec, 609 respostas válidas, margem de erro de cerca de 4%.</p>
+      <p class="note">Pesquisa do Itaipu Parquetec com turistas em Foz, 609 respostas válidas, margem de erro de cerca de 4%.</p>
     </div>
   </div>
   <div class="card">
     <h3>O turista fica pouco mais de três noites, e isso quase não mudou</h3>
-    <p class="sub">Pesquisas de demanda do Itaipu Parquetec</p>
+    <p class="sub">Pesquisas do Itaipu Parquetec com turistas em Foz</p>
     <div class="scroll"><table>
       <tr><th>Dado</th><th class="num">Set/2025</th><th class="num">Ago/2026</th></tr>
-      <tr><td>Permanência média</td><td class="num">3,33 noites</td><td class="num">3,24 noites</td></tr>
+      <tr><td>Tempo médio em Foz</td><td class="num">3,33 noites</td><td class="num">3,24 noites</td></tr>
       <tr><td>Já conheciam Foz</td><td class="num">58,7%</td><td class="num">55,6%</td></tr>
       <tr><td>Chegaram de avião</td><td class="num">42,9%</td><td class="num">53%</td></tr>
       <tr><td>Entrevistas feitas no aeroporto</td><td class="num">22,8%</td><td class="num">32,4%</td></tr>
       <tr><td>Respostas válidas</td><td class="num">609</td><td class="num">537</td></tr>
     </table></div>
-    <div class="limit"><b>Cuidado com a chegada de avião:</b> em 2026, mais entrevistas foram feitas no aeroporto, e o ponto da BR-277 saiu da pesquisa. Parte da diferença pode vir daí. Os meses também são diferentes.</div>
+    <div class="limit"><b>Cuidado com a chegada de avião:</b> em 2026, mais entrevistas foram feitas no aeroporto, e deixou de haver entrevistas na BR-277. Parte da diferença pode vir daí. A comparação também é entre meses diferentes, setembro e agosto.</div>
     <p class="note"><b>Produtos locais:</b> em agosto de 2026, alimentos artesanais e da agricultura familiar somaram 41,9% das respostas sobre interesse em produtos e serviços locais, e o artesanato, 32,3%. Só 5,4% não tinham interesse.</p>
   </div>
 </section>
 
 <section id="p-indicadores" role="tabpanel" aria-labelledby="t-indicadores" hidden>
   <h2>A inscrição já coleta boa parte dos dados: faltam duas perguntas</h2>
-  <p class="lead">Com elas, daria para acompanhar o festival também pelo turismo, usando o que a organização já tem.</p>
+  <p class="lead">Com elas, daria para saber quem viaja a Foz por causa do festival e quanto tempo fica.</p>
   <div class="grid2">
     <div class="card">
       <h3>O que a inscrição de 2026 já perguntava</h3>
       <table id="insc"></table>
       <p class="note">Fonte: página de inscrição arquivada em 28/08/2026. O formulário pode ter mudado até novembro, e o de menores de 14 anos não pergunta a cidade.</p>
-      <h3 style="margin-top:20px">Uma ideia com os hotéis</h3>
-      <p>Um código de reserva do festival nos hotéis parceiros daria desconto a quem vem de fora e ajudaria a contar reservas e noites. Em 2026, uma agência já ofereceu pacotes com tarifas especiais para as datas do evento.</p>
-      <p class="note">Limite: só mede quem reservar com o código.</p>
+      <h3 style="margin-top:20px">Uma ideia sem pergunta nova</h3>
+      <p>Comparar quem se inscreveu com quem entrou no evento, por cidade. Muitas faltas em cidades distantes indicariam que a viagem pode ser uma barreira.</p>
+      <p class="note">Limite: precisa dos registros de entrada e mostra onde há mais faltas, não o motivo.</p>
     </div>
     <div class="card">
       <h3>Sugestão: duas perguntas, só para quem não mora em Foz</h3>
       <ol>
-        <li><b>Quantas noites você vai dormir em Foz?</b><br>Mostra a permanência de quem vem ao festival.</li>
-        <li><b>Qual é o principal motivo da sua viagem?</b><br>O festival, trabalho, lazer, visita a familiares ou outro. Separa quem veio pelo festival de quem já estaria na cidade, com opções parecidas com as da pesquisa de demanda do Parquetec.</li>
+        <li><b>Quantas noites você vai dormir em Foz?</b><br>Mostra quanto tempo fica na cidade quem vem ao festival.</li>
+        <li><b>Qual é o principal motivo da sua viagem?</b><br>O festival, trabalho, lazer, visita a familiares ou outro. Separa quem veio pelo festival de quem já estaria na cidade, com opções parecidas com as da pesquisa que o Parquetec faz com turistas.</li>
       </ol>
-      <h3 style="margin-top:20px">Os indicadores oficiais de turismo estão sem dados</h3>
+      <h3 style="margin-top:20px">Os três indicadores oficiais de turismo dos ODS estão sem dados</h3>
       <p class="sub">Situação no Brasil, segundo o IBGE (15/12/2026)</p>
       <table id="ofic"></table>
       <p class="note">São os indicadores das metas 8.9 e 12.b. Isso não quer dizer que faltem dados de turismo no Brasil: há pesquisas do IBGE e do próprio Parquetec.</p>
@@ -244,22 +293,23 @@ footer li{break-inside:avoid}
   </div>
   <div class="card">
     <h3>Indicadores sugeridos para o festival</h3>
-    <p class="sub">Inspirados nas metas dos ODS. Não são os indicadores oficiais.</p>
+    <p class="sub">Sugestões inspiradas nas metas dos ODS, não são os indicadores oficiais. Meta 8.9: turismo sustentável. Meta 10.2: inclusão. Meta 12.b: monitorar o turismo.</p>
     <div class="scroll"><table id="sug"></table></div>
     <div class="limit"><b>Meta nacional 12.b, revisada em 2025:</b> "Apoiar o desenvolvimento de capacidades regionais para monitorar os impactos ambientais, sociais e econômicos do turismo [...]"</div>
   </div>
   <div class="card">
     <h3>O que daria para decidir com esses dados</h3>
-    <p class="sub">O planejamento de 2027 já começou e, segundo o Parquetec, quer atrair novos públicos. As respostas mostrariam se eles vêm de fora.</p>
+    <p class="sub">O planejamento de 2027 já começou e, segundo o Parquetec, quer atrair novos públicos. Os dados mostrariam de onde eles vêm e quem viaja por causa do festival.</p>
     <div class="scroll"><table>
       <tr><th>Se o dado mostrar</th><th>A organização poderia</th></tr>
       <tr><td>Muita gente de um estado ou país</td><td>Reforçar a divulgação ali</td></tr>
-      <tr><td>Estadias curtas</td><td>Criar pacotes com hotéis e atrativos</td></tr>
-      <tr><td>Pouca gente vindo pelo festival</td><td>Rever a divulgação fora de Foz</td></tr>
+      <tr><td>Muitas faltas em cidades distantes</td><td>Planejar caravanas e apoio para quem vem de longe</td></tr>
+      <tr><td>Pouca gente viajando por causa do festival</td><td>Rever a divulgação fora de Foz</td></tr>
     </table></div>
+    <p class="note">O relatório do festival de 2025 diz que democratizar o acesso exige eliminar barreiras, e cita ingresso e transporte gratuitos a partir de bairros da cidade. Para quem mora longe, a viagem continua sendo um custo. As noites em Foz também ajudariam a conversar com hotéis sobre tarifas para essas datas, como uma agência já fez em 2026.</p>
   </div>
   <div class="card">
-    <h3>Simulador: o que essas respostas permitiriam calcular</h3>
+    <h3>Simulador: quanto movimentaria quem vem de fora</h3>
     <p class="sub">É uma conta de exemplo. Os valores são hipóteses, não uma estimativa do festival.</p>
     <div class="sim" style="margin-top:14px">
       <div>
@@ -278,11 +328,12 @@ footer li{break-inside:avoid}
 </section>
 </main>
 
-<footer class="wrap">
-  <h3 style="color:var(--ink)">Sobre este painel</h3>
+<footer class="rodape"><div class="wrap">
+  <h3>Sobre este painel</h3>
   <p>Exercício de análise de Brunno Victor, graduando em Ciências Econômicas (UNILA). Trabalho independente, sem vínculo com o Itaipu Parquetec, feito só com dados públicos. Atualizado em dezembro de 2026.</p>
   <details><summary>Fontes</summary><ul id="fontes"></ul></details>
-</footer>
+</div></footer>
+</div>
 <div id="tip" role="status"></div>
 
 <script>
@@ -319,7 +370,7 @@ function barras(el,itens,o={}){el.textContent='';const W=el.clientWidth||600,lab
 /* ---------- Festival ---------- */
 tabela($('#comp'),['Dado','2025','2026'],[
  ['Datas','22 a 25 de outubro','25 a 28 de novembro'],
- ['Público divulgado','cerca de 40 mil pessoas que passaram pelo parque','mais de 30 mil inscritos'],
+ ['Público divulgado','cerca de 40 mil pessoas que passaram pelo Itaipu Parquetec','mais de 30 mil inscritos'],
  ['Programação','cerca de 350 horas','mais de 300 horas e 173 atividades'],
  ['Projetos na FIciências','357 apresentados','mais de 500'],
  ['Origem na FIciências','11 estados e Paraguai','17 estados, Paraguai e Argentina'],
@@ -352,18 +403,18 @@ function dODS(){const P=filtrados(),N=P.length,ct={};P.forEach(p=>ct[p.o]=(ct[p.
   let h;if(!N)h='Nenhum projeto com esses filtros';else if(N<30||ord.length<3||empate)h=`${nf(N)} ${N===1?'projeto':'projetos'} com esses filtros`;else{const t=`${curto[top[0]]}, ${curto[top[1]]} e ${curto[top[2]]}`;h=t[0].toUpperCase()+t.slice(1)+` somam ${nf(sm/N*100)}% dos projetos`}
   $('#ods-h').textContent=h;$('#ods-n').textContent=`${nf(N)} de ${nf(D.proj.length)} projetos`;
   const pct=n=>nf(ct[n]/N*100,1)+'%';const it=[...ord,...(ct[0]?[0]:[])];
-  barras($('#c-ods'),it.map(n=>({nome:nomeODS(n),v:ct[n],rotulo:nf(ct[n]),dica:[[nf(ct[n]),ct[n]===1?'projeto':'projetos'],[pct(n),'do total filtrado']],cor:n===0?'var(--mute)':odsSel!==null&&odsSel!==n?'#b6d5f8':'var(--blue)',ativo:odsSel===n,clique:()=>{odsSel=odsSel===n?null:n;some();dODS()}})),{lab:300,lh:30});
+  barras($('#c-ods'),it.map(n=>({nome:nomeODS(n),v:ct[n],rotulo:nf(ct[n]),dica:[[nf(ct[n]),ct[n]===1?'projeto':'projetos'],[pct(n),'do total filtrado']],cor:n===0?'var(--mute)':odsSel!==null&&odsSel!==n?'#a9d6ef':'var(--blue)',ativo:odsSel===n,clique:()=>{odsSel=odsSel===n?null:n;some();dODS()}})),{lab:300,lh:30});
   tabela($('#tb-ods'),['ODS principal','Projetos','%'],it.map(n=>[nomeODS(n),nf(ct[n]),pct(n)]),[1,2]);dLista(P)}
 function dLista(P=filtrados()){const sem=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase(),b=sem($('#f-busca').value.trim());
   const L=P.filter(p=>(odsSel===null||p.o===odsSel)&&(!b||sem(p.n).includes(b)));
-  $('#lista-h').textContent=`${nf(L.length)} ${L.length===1?'projeto':'projetos'}`+(odsSel===null?'':` no ODS ${odsSel?nomeODS(odsSel):'indefinido'}`);
+  $('#lista-h').textContent=`${nf(L.length)} ${L.length===1?'projeto':'projetos'}`+(odsSel===null?'':(odsSel?` no ODS ${nomeODS(odsSel)}`:' sem ODS claro'));
   tabela($('#lista'),['Projeto','Categoria','Origem','ODS principal'],L.map(p=>[p.n,p.c,({PR:'Paraná',PY:'Paraguai',AR:'Argentina'})[p.u]||p.u,nomeODS(p.o)]))}
 ['#f-cat','#f-ori','#f-area','#f-tema'].forEach(s=>$(s).addEventListener('change',dODS));$('#f-busca').addEventListener('input',()=>dLista());
 $('#f-limpar').addEventListener('click',()=>{['#f-cat','#f-ori','#f-area','#f-tema','#f-busca'].forEach(s=>$(s).value='');odsSel=null;dODS()});
 
 const nT=D.proj.filter(p=>p.t==='T').length,nC=D.proj.filter(p=>p.t==='C').length;
 $('#tur-h').textContent=`Turismo aparece em só ${nT} dos ${nf(D.proj.length)} projetos`;
-$('#tur-p').textContent=`Outros ${nC} tratam de cultura local, patrimônio ou produto típico. Há espaço para aproximar a feira do principal setor da cidade, por exemplo com um tema ou prêmio de turismo sustentável.`;
+$('#tur-p').textContent=`Outros ${nC} tratam de cultura local, patrimônio ou produto típico. Uma ideia é criar na FIciências um tema ou prêmio de turismo sustentável, um setor importante para a economia da cidade.`;
 const vai=t=>{['#f-cat','#f-ori','#f-area','#f-busca'].forEach(s=>$(s).value='');odsSel=null;$('#f-tema').value=t;dODS();$('#cartao-lista').scrollIntoView({block:'start'})};
 $('#b-tur').addEventListener('click',()=>vai('T'));$('#b-cul').addEventListener('click',()=>vai('C'));
 
@@ -404,9 +455,10 @@ tabela($('#tb-gasto'),['Faixa','%'],gasto.map(([n,v])=>[n,nf(v,1)+'%']),[1]);
 const st=(t,c)=>H('span',t,'st '+c);
 tabela($('#insc'),['Informação','Já pergunta?'],[['País, estado e cidade',1],['Se mora em Foz, e em qual bairro',1],['Perfil e instituição (escola, empresa)',1],['Interesse em Turismo Sustentável',1],['Como pretende ir ao festival',1],['Quantas noites vai dormir em Foz',0],['Principal motivo da viagem',0]].map(([a,b])=>[a,st(b?'Sim':'Não',b?'ok':'no')]));
 tabela($('#ofic'),['Indicador','Situação'],D.oficiais.map(o=>[o[0]+', '+o[1],st(o[2],'no')]));
-tabela($('#sug'),['Dimensão','Indicador','Como calcular','O dado já existe?','Meta'],[
+tabela($('#sug'),['Dimensão','Indicador','Como calcular','O dado já existe?','Meta ODS'],[
  ['Econômica','Participantes de fora de Foz','de fora ÷ total de inscritos','Sim, na inscrição','8.9'],
- ['Econômica','Noites ligadas ao festival','soma das noites de quem veio pelo festival','Não, depende das duas perguntas','8.9'],
+ ['Econômica','Noites em Foz pelo festival','soma das noites de quem veio pelo festival','Não, depende das duas perguntas','8.9'],
+ ['Social','Presença por cidade','presentes ÷ inscritos, em cada cidade','Em parte, precisa dos registros de entrada','10.2'],
  ['Social','Estudantes da rede pública','rede pública ÷ estudantes inscritos','Em parte, pelo nome da escola','10.2'],
  ['Cultural','Expositores e atrações locais','locais ÷ total','Dá para levantar na programação','8.9'],
  ['Ambiental','Uso de transporte coletivo','coletivo ÷ total de inscritos','Sim, na inscrição','12.b']]);
@@ -416,11 +468,15 @@ function sim(){const p=+$('#s-p').value,n=+$('#s-n').value,g=+$('#s-g').value,t=
 
 for(const [n,u] of D.fontes){const l=H('li'),a=H('a',n);a.href=u;a.target='_blank';a.rel='noopener';l.append(a);$('#fontes').append(l)}
 
+/* ---------- Tela inicial ---------- */
+{const so=a=>D.anac.filter(x=>x[0].startsWith(a+'-')&&+x[0].slice(5)<=10).reduce((t,x)=>t+x[1],0);
+$('#k-av').textContent='+'+nf((so(2026)/so(2025)-1)*100)+'%';$('#k-ods').textContent=D.proj.filter(p=>p.t==='T').length+' de '+nf(D.proj.length)}
+
 /* ---------- Abas ---------- */
 const abas=[...document.querySelectorAll('nav button')],desenha={festival:dFunil,ods:dODS,turismo(){dAv();dPq();dGasto()},indicadores(){}};let atual='';
-function abre(n,foco){if(!desenha[n])n='festival';atual=n;some();abas.forEach(b=>{const on=b.dataset.tab===n;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;$('#p-'+b.dataset.tab).hidden=!on;if(on&&foco)b.focus()});desenha[n]()}
+function abre(n,foco){some();const capa=!desenha[n];$('#capa').hidden=!capa;$('#app').hidden=capa;if(capa){atual='';return}atual=n;abas.forEach(b=>{const on=b.dataset.tab===n;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;$('#p-'+b.dataset.tab).hidden=!on;if(on&&foco)b.focus()});desenha[n]()}
 abas.forEach((b,i)=>{b.addEventListener('click',()=>{history.replaceState(null,'','#'+b.dataset.tab);abre(b.dataset.tab);scrollTo(0,0)});b.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=abas[(i+d+abas.length)%abas.length].dataset.tab;history.replaceState(null,'','#'+n);abre(n,1)}})});
-addEventListener('hashchange',()=>abre(location.hash.slice(1)));let tm;addEventListener('resize',()=>{clearTimeout(tm);tm=setTimeout(()=>desenha[atual](),120)});
+addEventListener('hashchange',()=>{abre(location.hash.slice(1));scrollTo(0,0)});let tm;addEventListener('resize',()=>{clearTimeout(tm);tm=setTimeout(()=>atual&&desenha[atual](),120)});
 abre(location.hash.slice(1));
 </script>
 </body>
